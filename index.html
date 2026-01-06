@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Assisted Travel Agent</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.wrapper {
+    text-align: center;
+}
+
+/* Heading */
+.wrapper h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Instruction row */
+.instruction {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Langflow icon size alignment */
+langflow-chat {
+    position: relative !important;
+    transform: scale(0.9);
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+    <h1>Hello, I am your personal travel assistant.</h1>
+
+    <div class="instruction">
+        <span>Click on icon to chat</span>
+
+        <!-- Langflow Chat Widget -->
+        <script src="https://cdn.jsdelivr.net/gh/logspace-ai/langflow-embedded-chat@v1.0.7/dist/build/static/js/bundle.min.js"></script>
+
+        <langflow-chat
+            window_title="Goa Travel Agent"
+            flow_id="cea23b1b-6e82-4fad-9a1d-739ca2a3fee7"
+            host_url="https://aws-us-east-2.langflow.datastax.com/lf/ff9aec24-4f59-40b7-abc1-1ac6e1ae123c"
+            additional_headers='{"Authorization":"Bearer AstraCS:jGUFeZPifcpwcZYoPBgMiQJp:04b512f540745a85a488fd335fc5764c6e802c2f0e58f288902f85ed94bb45a2","Content-Type":"application/json"}'>
+        </langflow-chat>
+    </div>
+</div>
+
+</body>
+</html>
